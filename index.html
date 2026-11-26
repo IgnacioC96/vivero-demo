@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivero Raíces del Oeste · Plantas, sustratos y asesoramiento en Ituzaingó</title>
+<meta name="description" content="Plantas de interior y exterior, sustratos, fertilizantes y control de plagas. Asesoramiento por WhatsApp. Ituzaingó, zona oeste.">
+<style>
+  :root{
+    --verde:#2f6b3a; --verde-osc:#1f4a28; --verde-claro:#e8f2e5;
+    --tierra:#8a5a3b; --crema:#faf7f0; --texto:#1e261f; --gris:#5d665e;
+    --radio:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--texto);background:var(--crema);line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .demo-banner{background:var(--tierra);color:#fff;text-align:center;font-size:.85rem;padding:6px}
+
+  header{position:sticky;top:0;background:rgba(250,247,240,.95);backdrop-filter:blur(6px);z-index:10;border-bottom:1px solid #e4e0d5}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--verde-osc);text-decoration:none;font-size:1.1rem}
+  .nav-links{display:flex;gap:22px}
+  .nav-links a{text-decoration:none;color:var(--gris);font-weight:500}
+  .nav-links a:hover{color:var(--verde)}
+  @media(max-width:720px){.nav-links{display:none}}
+
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:none;cursor:pointer;font-size:1rem}
+  .btn-wa{background:#25d366;color:#0b3d1d}
+  .btn-wa:hover{filter:brightness(.95)}
+  .btn-outline{border:2px solid var(--verde);color:var(--verde);background:transparent}
+
+  .hero{padding:72px 0 56px;background:radial-gradient(circle at 85% 20%,#cfe6c9 0,transparent 45%),radial-gradient(circle at 10% 90%,#f1e2cf 0,transparent 40%)}
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .hero h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.1;color:var(--verde-osc);margin-bottom:16px}
+  .hero p{font-size:1.15rem;color:var(--gris);margin-bottom:28px;max-width:540px}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .hero-card{background:#fff;border-radius:24px;padding:28px;box-shadow:0 10px 30px rgba(31,74,40,.12)}
+  .hero-card h3{color:var(--verde-osc);margin-bottom:10px}
+  .hero-card ul{list-style:none;display:grid;gap:8px;color:var(--gris)}
+  .badge{display:inline-block;background:var(--verde-claro);color:var(--verde-osc);font-weight:700;font-size:.8rem;padding:4px 10px;border-radius:999px;margin-bottom:14px}
+  @media(max-width:820px){.hero-grid{grid-template-columns:1fr}}
+
+  section{padding:64px 0}
+  .titulo{font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--verde-osc);margin-bottom:8px}
+  .subtitulo{color:var(--gris);margin-bottom:32px}
+
+  .cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+  .cat{background:#fff;border-radius:var(--radio);padding:20px;text-align:center;border:1px solid #ece8dc}
+  .cat span{font-size:2rem;display:block;margin-bottom:6px}
+
+  .catalogo{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+  .prod{background:#fff;border-radius:var(--radio);overflow:hidden;border:1px solid #ece8dc;display:flex;flex-direction:column}
+  .prod-img{height:150px;display:grid;place-items:center;font-size:4rem;background:linear-gradient(135deg,var(--verde-claro),#f4efe2)}
+  .prod-body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .prod-body h4{font-size:1.05rem}
+  .prod-body p{color:var(--gris);font-size:.92rem;flex:1}
+  .tag{font-size:.75rem;font-weight:700;color:var(--tierra)}
+  .prod button{margin-top:8px;background:var(--verde);color:#fff;border:none;border-radius:10px;padding:10px;font-weight:700;cursor:pointer}
+  .prod button:hover{background:var(--verde-osc)}
+
+  .plaga{background:var(--verde-osc);color:#eaf3e7;border-radius:24px;padding:36px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+  .plaga .icono{font-size:4.5rem}
+  .plaga h3{font-size:1.5rem;color:#fff;margin-bottom:8px}
+  .plaga ol{margin:12px 0 0 20px;display:grid;gap:4px}
+  .plaga small{display:block;margin-top:14px;opacity:.75}
+  @media(max-width:640px){.plaga{grid-template-columns:1fr;text-align:left}}
+
+  .info{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .info-box{background:#fff;border-radius:var(--radio);padding:24px;border:1px solid #ece8dc}
+  .info-box table{width:100%;border-collapse:collapse}
+  .info-box td{padding:6px 0;border-bottom:1px dashed #e4e0d5}
+  .info-box td:last-child{text-align:right;font-weight:600}
+  .mapa{border:0;width:100%;height:100%;min-height:280px;border-radius:var(--radio)}
+  @media(max-width:820px){.info{grid-template-columns:1fr}}
+
+  details{background:#fff;border-radius:12px;padding:16px 20px;border:1px solid #ece8dc;margin-bottom:10px}
+  summary{font-weight:700;cursor:pointer}
+  details p{color:var(--gris);margin-top:8px}
+
+  footer{background:#1a2a1c;color:#b9c7b8;padding:32px 0;font-size:.9rem;text-align:center}
+  .wa-flotante{position:fixed;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:20;text-decoration:none;font-size:1.8rem}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Sitio de demostración · Vivero ficticio · Diseño y desarrollo: Ignacio C.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">🌿 Raíces del Oeste</a>
+    <nav class="nav-links">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#plaga">Plaga de la semana</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <a class="btn btn-wa" data-wa="Hola! Quiero hacer una consulta" href="#">WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">📍 Ituzaingó · Zona Oeste</span>
+      <h1>Plantas sanas, sin vueltas.</h1>
+      <p>Plantas de interior y exterior, sustratos, fertilizantes y control de plagas. ¿Tu planta está rara? Mandanos una foto y te decimos qué tiene.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa" data-wa="Hola! Les mando una foto de mi planta para que me digan qué tiene" href="#">📷 Consultar por foto</a>
+        <a class="btn btn-outline" href="#catalogo">Ver catálogo</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>¿Por qué elegirnos?</h3>
+      <ul>
+        <li>✅ Asesoramiento real, no solo venta</li>
+        <li>✅ Productos que se consiguen y funcionan acá</li>
+        <li>✅ Envíos en zona oeste</li>
+        <li>✅ Pagás con transferencia o Mercado Pago</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="titulo">Qué vas a encontrar</h2>
+    <p class="subtitulo">Todo para tu casa, balcón, jardín o huerta.</p>
+    <div class="cats">
+      <div class="cat"><span>🪴</span>Interior</div>
+      <div class="cat"><span>🌳</span>Exterior</div>
+      <div class="cat"><span>🍅</span>Huerta</div>
+      <div class="cat"><span>🌵</span>Suculentas</div>
+      <div class="cat"><span>🪨</span>Sustratos</div>
+      <div class="cat"><span>🧴</span>Fertilizantes</div>
+    </div>
+  </div>
+</section>
+
+<section id="catalogo" style="background:#fff">
+  <div class="wrap">
+    <h2 class="titulo">Destacados de la temporada</h2>
+    <p class="subtitulo">Consultá stock y precio por WhatsApp. Te respondemos en el día.</p>
+    <div class="catalogo">
+      <div class="prod"><div class="prod-img">🪴</div><div class="prod-body"><span class="tag">INTERIOR · FÁCIL</span><h4>Potus</h4><p>Ideal para principiantes. Aguanta poca luz y se reproduce fácil.</p><button data-producto="Potus">Consultar</button></div></div>
+      <div class="prod"><div class="prod-img">🌿</div><div class="prod-body"><span class="tag">INTERIOR · LUZ INDIRECTA</span><h4>Monstera deliciosa</h4><p>La estrella del living. Riego moderado, sin sol directo.</p><button data-producto="Monstera deliciosa">Consultar</button></div></div>
+      <div class="prod"><div class="prod-img">🍅</div><div class="prod-body"><span class="tag">HUERTA · VERANO</span><h4>Plantines de tomate</h4><p>Época ideal para trasplantar. Te armamos el combo con sustrato.</p><button data-producto="Plantines de tomate">Consultar</button></div></div>
+      <div class="prod"><div class="prod-img">🌸</div><div class="prod-body"><span class="tag">EXTERIOR · SOL</span><h4>Lavanda</h4><p>Resistente al calor, aromática y atrae polinizadores.</p><button data-producto="Lavanda">Consultar</button></div></div>
+      <div class="prod"><div class="prod-img">🪨</div><div class="prod-body"><span class="tag">SUSTRATOS</span><h4>Sustrato para interior</h4><p>Liviano, con buen drenaje. Bolsas de 10, 25 y 50 L.</p><button data-producto="Sustrato para interior">Consultar</button></div></div>
+      <div class="prod"><div class="prod-img">🧴</div><div class="prod-body"><span class="tag">CUIDADO</span><h4>Kit anti-cochinilla</h4><p>Lo que necesitás para controlarla, con instrucciones de uso.</p><button data-producto="Kit anti-cochinilla">Consultar</button></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="plaga">
+  <div class="wrap">
+    <div class="plaga">
+      <div class="icono">🐛</div>
+      <div>
+        <span class="badge">PLAGA DE LA SEMANA</span>
+        <h3>Cochinilla algodonosa: los "copitos blancos"</h3>
+        <p>Con el calor aparece en las axilas de las hojas y debajo de ellas. Chupa la savia y deja una melaza pegajosa.</p>
+        <ol>
+          <li>Separá la planta de las demás.</li>
+          <li>Limpiá los copitos con un hisopo con alcohol.</li>
+          <li>Si hay muchos, consultanos el producto según tu planta.</li>
+        </ol>
+        <small>Usá siempre productos de uso domiciliario y respetá la etiqueta. Ante la duda, mandanos una foto.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="horarios" style="background:#fff">
+  <div class="wrap">
+    <h2 class="titulo">Visitanos</h2>
+    <p class="subtitulo">Ituzaingó, Buenos Aires. Estacionamiento en la puerta.</p>
+    <div class="info">
+      <div class="info-box">
+        <table>
+          <tr><td>Lunes a viernes</td><td>9 a 13 · 15 a 19 h</td></tr>
+          <tr><td>Sábados</td><td>9 a 19 h</td></tr>
+          <tr><td>Domingos</td><td>9 a 13 h</td></tr>
+          <tr><td>Envíos</td><td>Zona oeste</td></tr>
+          <tr><td>Pagos</td><td>Efectivo · Transferencia · MP</td></tr>
+        </table>
+        <div style="margin-top:20px">
+          <a class="btn btn-wa" data-wa="Hola! Quiero saber cómo llegar" href="#">Cómo llegar</a>
+        </div>
+      </div>
+      <iframe class="mapa" loading="lazy" title="Mapa"
+        src="https://maps.google.com/maps?q=Ituzaing%C3%B3,%20Buenos%20Aires&z=14&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="titulo">Preguntas frecuentes</h2>
+    <p class="subtitulo">Lo que más nos consultan.</p>
+    <details><summary>¿Hacen envíos?</summary><p>Sí, en zona oeste. Consultá el costo según tu barrio.</p></details>
+    <details><summary>Mi planta tiene hojas amarillas, ¿qué hago?</summary><p>Puede ser exceso de riego, falta de luz o de nutrientes. Mandanos una foto por WhatsApp y te ayudamos.</p></details>
+    <details><summary>¿Qué sustrato uso para interior?</summary><p>Uno liviano y con buen drenaje. Te recomendamos el adecuado según la planta y la maceta.</p></details>
+    <details><summary>¿Cómo pago?</summary><p>Efectivo, transferencia o Mercado Pago.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    🌿 Raíces del Oeste · Ituzaingó, Buenos Aires<br>
+    Sitio de demostración — diseño y desarrollo: Ignacio C.
+  </div>
+</footer>
+
+<a class="wa-flotante" data-wa="Hola! Quiero hacer una consulta" href="#" aria-label="WhatsApp">💬</a>
+
+<script>
+  // Cambiá este número (formato: 549 + código de área sin 0 + número sin 15)
+  const WHATSAPP = "5491154224094";
+
+  const waLink = (msg) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+
+  document.querySelectorAll("[data-wa]").forEach(el => {
+    el.href = waLink(el.dataset.wa);
+    el.target = "_blank";
+    el.rel = "noopener";
+  });
+
+  document.querySelectorAll("[data-producto]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      window.open(waLink(`Hola! Quería consultar stock y precio de: ${btn.dataset.producto}`), "_blank");
+    });
+  });
+</script>
+</body>
+</html>
